@@ -14,14 +14,14 @@
   "dependencies": {
     "clsx": "^2.1.1",
     "gray-matter": "^4.0.3",
-    "mermaid": "^12.4.0",
-    "next": "^16.4.6",
+    "mermaid": "^13.0.0",
+    "next": "^16.5.3",
     "react": "19.3.1",
     "react-dom": "19.3.1",
     "react-markdown": "^10.1.0",
     "remark-gfm": "^4.0.0",
-    "shiki": "^4.6.0",
-    "tailwind-merge": "^3.7.1"
+    "shiki": "^4.8.3",
+    "tailwind-merge": "^3.7.3"
   },
   "devDependencies": {
     "@eslint/eslintrc": "^3",
@@ -30,8 +30,8 @@
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "eslint": "^10",
-    "eslint-config-next": "16.4.6",
-    "postcss": "^8.5.34",
+    "eslint-config-next": "16.5.3",
+    "postcss": "^8.5.35",
     "tailwindcss": "^4.2.2",
     "typescript": "^7"
   }
